@@ -1,0 +1,52 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.App {
+  position: relative;
+  min-height: 100vh;
+}
+
+.main-content {
+  padding: 2rem;
+}
+
+.main-content h1 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.main-content p {
+  color: #666;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.chatbot-toggle-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.chatbot-toggle-btn:hover {
+  background-color: #0056b3;
+}
+
+@media (prefers-color-scheme: light) {
+  .main-content h1 {
+    color: #213547;
+  }
+  
+  .main-content p {
+    color: #535353;
+  }
+}
